@@ -1,15 +1,11 @@
 # 📱 MiniSocial — Full-Stack Social Media Platform
 
-## 🌐 Live Demo
-🔗 **Coming soon!** (Deploy after submission)
-
----
-
 ## 📌 Project Description
 
 MiniSocial is a lightweight, full-stack social media web application that allows users to share their thoughts, photos, and moments — similar to Instagram/Twitter but in a simplified version.
 
 Built as Task 2 for **CodeAlpha Full Stack Development Internship**.
+<img width="1894" height="999" alt="image" src="https://github.com/user-attachments/assets/b8bc3f7c-7c5f-4328-807b-d3989d1d88ed" />
 
 ---
 
